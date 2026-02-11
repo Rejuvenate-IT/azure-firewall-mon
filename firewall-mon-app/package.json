@@ -29,7 +29,7 @@
     "@lottiefiles/lottie-player": "^2.0.12",
     "@microsoft/applicationinsights-angularplugin-js": "^15.3.6",
     "@microsoft/applicationinsights-web": "^3.3.7",
-    "axios": "^1.9.0",
+    "axios": "^1.13.5",
     "crypto-js": "^4.2.0",
     "crypto.js": "^3.3.4",
     "ng-table-virtual-scroll": "^1.6.1",
