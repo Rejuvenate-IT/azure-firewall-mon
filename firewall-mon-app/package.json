@@ -43,7 +43,7 @@
   "devDependencies": {
     "@angular-builders/custom-webpack": "^20.0.0",
     "@angular/build": "^20.0.4",
-    "@angular/cli": "^20.0.4",
+    "@angular/cli": "^20.3.16",
     "@angular/compiler-cli": "~20.0.5",
     "@types/crypto-js": "^4.2.2",
     "@types/jasmine": "~5.1.8",
